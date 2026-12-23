@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark">
+<title>Nostress Agency | Agence d’activation à impact humain</title>
+<meta name="description" content="Nostress Agency, agence d’activation à impact humain basée à Douala (Cameroun). Stratégie, communication, événements et activations qui font grandir les marques en changeant le monde. Initiatrice de 1 Repas pour tous.">
+<meta name="theme-color" content="#000000">
+<link rel="canonical" href="https://nostressagency.com/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Nostress Agency">
+<meta property="og:url" content="https://nostressagency.com/">
+<meta property="og:title" content="Nostress Agency | Faire grandir les marques en changeant le monde">
+<meta property="og:description" content="Agence d’activation à impact humain à Douala. Découvrez 1 Repas pour tous : 2 000 repas, 2 000 personnes touchées, 2 000 kits distribués.">
+<meta property="og:image" content="https://nostressagency.com/img/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" id="favicon" type="image/png" href="img/favicon-32.png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="manifest" href="site.webmanifest">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Organization","name":"Nostress Agency","alternateName":"Nostress","url":"https://nostressagency.com/","logo":"https://nostressagency.com/img/logo.png","image":"https://nostressagency.com/img/og.jpg","description":"Agence d’activation à impact humain basée à Douala, Cameroun.","email":"Nostress01995@gmail.com","telephone":"+237696764331","address":{"@type":"PostalAddress","addressLocality":"Douala","addressCountry":"CM"},"founder":{"@type":"Person","name":"Towa Danike"},"areaServed":["CM","Africa"]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+/*
+VOICE: confident, nightlife energy with a social conscience; Douala after dark and in daylight.
+IDEA: the brand's own charter, black ground, white writing, red titles, like the NOSTRESS AGENCY logo itself.
+PICTURE: real event photos (King Street Party, Mbolé Expérience, 1 Repas pour tous) in a mosaic with the NS mark as a seal.
+COLOUR and TYPE: black #000, white text, logo red #ed0a0a for titles; Poppins throughout (the logo's lettering), italic for the red accents.
+LAYOUT: black bands separated by fine rules; method as a red line with six stops; donation as one calm panel.
+*/
+:root{color-scheme:dark;--bg:#000;--s1:#0d0d0d;--s2:#161616;--line:#262626;--ink:#fff;--soft:#b8b8b8;--red:#ed0a0a;--redH:#ff2323}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.65 Poppins,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{line-height:1.1;margin:0;text-wrap:balance;color:var(--red)}
+h1{font-size:clamp(36px,5.6vw,68px);font-weight:900;letter-spacing:-.02em}
+h2{font-size:clamp(30px,3.8vw,46px);font-weight:800;letter-spacing:-.015em}
+h3{font-size:20px;font-weight:700}
+p{margin:0 0 1em;max-width:64ch}
+a{color:inherit}
+img{display:block;max-width:100%}
+.wrap{max-width:1240px;margin:0 auto}
+.band{padding:clamp(52px,7vw,104px) max(5vw,16px);border-top:1px solid var(--line)}
+.lede{font-size:clamp(17px,1.45vw,19px);color:var(--soft)}
+.it{font-style:italic}
+:focus-visible{outline:3px solid var(--redH);outline-offset:3px;border-radius:6px}
+
+/* nav */
+header{position:sticky;top:0;z-index:30;background:rgba(0,0,0,.88);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;gap:16px;padding:10px max(5vw,16px);max-width:1340px;margin:0 auto}
+.logo{display:flex;align-items:center;gap:12px;text-decoration:none;flex:none}
+.logo img{height:40px;width:auto}
+.logo span{font-weight:600;font-size:14px;letter-spacing:.3em;line-height:1.1}
+.logo span i{display:block;color:var(--red);font-weight:900;font-size:11px;letter-spacing:.28em}
+.links{display:flex;gap:2px;margin-left:auto;flex-wrap:wrap}
+.links a{text-decoration:none;padding:10px 11px;border-radius:999px;font-weight:500;font-size:14.5px}
+.links a:hover{background:var(--s2)}
+.lang{display:flex;border:1.5px solid var(--line);border-radius:999px;padding:3px;flex:none}
+.lang button{all:unset;cursor:pointer;min-width:40px;height:36px;display:grid;place-items:center;border-radius:999px;font-weight:600;font-size:14px;color:var(--soft)}
+.lang button[aria-pressed=true]{background:#fff;color:#000}
+.lang button:focus-visible{outline:3px solid var(--redH)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;white-space:nowrap;min-height:48px;padding:0 24px;border-radius:999px;border:0;font:600 15.5px Poppins,sans-serif;text-decoration:none;cursor:pointer;background:var(--red);color:#fff}
+.btn:hover{background:var(--redH)}
+.btn.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.btn.ghost:hover{background:#fff;color:#000}
+.btn.white{background:#fff;color:#000}
+.btn svg{width:20px;height:20px;flex:none}
+.menu{display:none}
+@media(max-width:1240px){.links{display:none;position:absolute;top:100%;left:0;right:0;flex-direction:column;background:#000;padding:12px max(5vw,16px) 20px;border-bottom:1px solid var(--line)}
+.links.open{display:flex}.links a{padding:14px 12px;font-size:17px}.lang{margin-left:auto}.menu{display:inline-flex;margin-left:0;min-height:44px;padding:0 18px;background:transparent;box-shadow:inset 0 0 0 2px #fff}.nav>.cta{display:none}}
+@media(max-width:420px){.logo span{display:none}}
+
+/* hero */
+.hero{border-top:0;padding-top:clamp(32px,4.5vw,64px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,4vw,64px);align-items:center}
+.kick{display:inline-flex;align-items:center;gap:12px;font-weight:600;font-size:14.5px;margin-bottom:20px;color:#fff}
+.kick::before{content:"";width:30px;height:3px;background:var(--red)}
+.hero .lede{margin-top:22px}
+.acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+.mosaic{position:relative;display:grid;grid-template-columns:1fr 1fr;grid-template-rows:1.35fr 1fr;gap:12px;aspect-ratio:1.05}
+.mosaic figure{margin:0;overflow:hidden;border-radius:20px;position:relative;background:var(--s2)}
+.mosaic figure:first-child{grid-column:1/3;border-radius:20px 110px 20px 20px}
+.mosaic img{width:100%;height:100%;object-fit:cover}
+.mosaic figcaption{position:absolute;right:10px;bottom:10px;background:rgba(0,0,0,.78);font-size:12.5px;font-weight:600;padding:5px 12px;border-radius:999px;border:1px solid rgba(255,255,255,.18)}
+.seal{position:absolute;left:50%;top:57.4%;transform:translate(-50%,-50%);width:94px;height:94px;border-radius:50%;background:#000;display:grid;place-items:center;box-shadow:0 0 0 3px var(--red),0 0 0 9px #000}
+.seal img{width:56px}
+.ticker{background:var(--red);color:#fff;font:italic 800 17px Poppins,sans-serif;padding:16px max(5vw,16px);display:flex;gap:10px 30px;flex-wrap:wrap;justify-content:center;letter-spacing:.02em}
+@media(max-width:860px){.hero .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.seal{width:70px;height:70px}.seal img{width:42px}}
+
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px)}
+.trio{display:grid;gap:14px}
+.trio div{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.trio h3{margin-bottom:6px;font-size:19px}.trio p{margin:0;color:var(--soft);font-size:15.5px}
+.manifest{font:italic 800 clamp(22px,2.3vw,28px)/1.25 Poppins,sans-serif;margin:30px 0 0;padding-left:20px;border-left:4px solid var(--red);max-width:26ch}
+@media(max-width:860px){.two{grid-template-columns:minmax(0,1fr)}}
+
+/* expertise */
+.tabs{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:clamp(20px,4vw,56px);margin-top:40px}
+.tablist{display:flex;flex-direction:column;gap:6px}
+.tab{all:unset;cursor:pointer;display:flex;gap:14px;align-items:center;padding:15px 18px;border-radius:14px;font-weight:600;font-size:16px;min-height:44px}
+.tab i{width:12px;height:12px;border-radius:50%;flex:none;border:2px solid #555}
+.tab:hover{background:var(--s2)}
+.tab[aria-selected=true]{background:#fff;color:#000}
+.tab[aria-selected=true] i{background:var(--red);border-color:var(--red)}
+.tab:focus-visible{outline:3px solid var(--redH)}
+.panel{background:var(--s1);border:1px solid var(--line);border-radius:26px;padding:clamp(24px,3.5vw,44px)}
+.panel.core{border-color:var(--red);box-shadow:inset 0 0 0 1px var(--red)}
+.tag{display:inline-block;background:var(--red);color:#fff;font-weight:600;font-size:13.5px;padding:4px 12px;border-radius:999px;margin-bottom:14px}
+.panel h3{font-size:clamp(24px,2.8vw,34px);margin-bottom:14px}
+.panel p{color:var(--soft)}
+.chips{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:22px 0 0}
+.chips li{background:var(--s2);border:1px solid var(--line);padding:8px 16px;border-radius:999px;font-size:14.5px;font-weight:500}
+@media(max-width:760px){.tabs{grid-template-columns:minmax(0,1fr)}.tablist{flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:6px}.tab{flex:none;scroll-snap-align:start;font-size:15px}}
+
+/* method */
+.route{position:relative;display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:18px;margin-top:56px;list-style:none;padding:0}
+.route::before{content:"";position:absolute;left:4%;right:4%;top:27px;height:4px;background:var(--red)}
+.stop{width:58px;height:58px;border-radius:50%;background:#000;border:4px solid var(--red);display:grid;place-items:center;font-weight:800;font-size:19px;margin-bottom:18px;position:relative}
+.route h3{font-size:18px;margin-bottom:6px;color:#fff}
+.route p{font-size:15px;color:var(--soft);margin:0}
+.conv{margin-top:48px;font:italic 800 clamp(19px,1.9vw,24px)/1.35 Poppins,sans-serif;max-width:42ch}
+@media(max-width:900px){.route{grid-template-columns:minmax(0,1fr);gap:26px;margin-top:36px}
+.route::before{left:27px;right:auto;top:10px;bottom:10px;width:4px;height:auto}
+.route li{display:grid;grid-template-columns:58px minmax(0,1fr);gap:18px;align-items:start}.stop{margin:0}}
+
+/* projects */
+.feature{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:var(--s1);border:1px solid var(--line);border-radius:28px;overflow:hidden;margin-top:36px}
+.feature .ph{position:relative;min-height:380px}
+.feature .ph img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.feature .txt{padding:clamp(26px,3.5vw,48px);display:flex;flex-direction:column;justify-content:center}
+.badge{align-self:flex-start;border:1.5px solid var(--red);color:#fff;font-weight:600;font-size:13.5px;padding:4px 14px;border-radius:999px;margin-bottom:16px}
+.feature h3{font-size:clamp(28px,3.2vw,40px);font-weight:900;margin-bottom:14px}
+.feature p{color:var(--soft)}
+.facts{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:6px 0 24px}
+.facts li{background:var(--s2);padding:6px 14px;border-radius:999px;font-size:14px;font-weight:500}
+.btns{display:flex;flex-wrap:wrap;gap:10px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:36px}
+.card{border-radius:24px;overflow:hidden;background:var(--s1);border:1px solid var(--line);display:flex;flex-direction:column}
+.card .art{position:relative;aspect-ratio:4/3;background:var(--s2)}
+.card .art img,.card .art svg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.card .txt{padding:22px 24px 26px;display:flex;flex-direction:column;flex:1}
+.kind{font-size:13.5px;font-weight:600;color:var(--soft);margin-bottom:6px}
+.card h3{font-size:22px;margin-bottom:8px}
+.card p{color:var(--soft);font-size:15.5px}
+.card .more{margin-top:auto;align-self:flex-start;background:none;border:0;color:#fff;font:600 15px Poppins;padding:8px 0;cursor:pointer;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:5px;text-decoration-thickness:2px;min-height:44px}
+@media(max-width:900px){.feature{grid-template-columns:minmax(0,1fr)}.feature .ph{min-height:280px}.grid3{grid-template-columns:minmax(0,1fr)}}
+@media(min-width:601px) and (max-width:900px){.grid3{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* gallery */
+.ghead{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:20px}
+.filters{display:flex;gap:8px;flex-wrap:wrap;margin-top:26px}
+.filters button{all:unset;cursor:pointer;min-height:42px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);font-weight:600;font-size:14.5px;display:inline-flex;align-items:center}
+.filters button[aria-pressed=true]{background:var(--red);border-color:var(--red)}
+.filters button:focus-visible{outline:3px solid var(--redH)}
+.arrows{display:flex;gap:10px}
+.arrows button{width:50px;height:50px;border-radius:50%;border:2px solid #fff;background:transparent;color:#fff;cursor:pointer;display:grid;place-items:center}
+.arrows button:hover{background:#fff;color:#000}
+.arrows svg{width:22px;height:22px}
+.strip{display:flex;gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;margin-top:22px;padding-bottom:14px;scrollbar-color:var(--red) transparent}
+.strip button{all:unset;cursor:zoom-in;flex:none;scroll-snap-align:start;height:min(62vw,400px);border-radius:18px;overflow:hidden;position:relative;background:var(--s2)}
+.strip button.p{aspect-ratio:2/3}.strip button.l{aspect-ratio:4/3}
+.strip img{width:100%;height:100%;object-fit:cover;transition:transform .5s}
+.strip button:hover img{transform:scale(1.04)}
+.strip button span{position:absolute;left:10px;bottom:10px;background:rgba(0,0,0,.75);font-size:12px;font-weight:600;padding:4px 10px;border-radius:999px}
+.strip button:focus-visible{outline:3px solid var(--redH);outline-offset:-3px}
+.gnote{font-size:13.5px;color:var(--soft);margin-top:8px}
+dialog{border:0;padding:0;background:transparent;max-width:min(94vw,1200px);width:100%;color:#fff}
+dialog::backdrop{background:rgba(0,0,0,.94)}
+dialog img{width:100%;max-height:80vh;object-fit:contain;border-radius:12px}
+.lbbar{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:10px;margin-top:12px}
+.lbbar button{min-height:46px;padding:0 18px;border-radius:999px;border:2px solid #fff;background:transparent;color:#fff;font:600 14.5px Poppins;cursor:pointer}
+.lbbar #lbClose{background:var(--red);border-color:var(--red)}
+
+/* donation */
+.don .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:clamp(28px,5vw,72px);align-items:start}
+.don .photo{border-radius:24px;overflow:hidden;margin-top:28px;aspect-ratio:4/3}
+.don .photo img{width:100%;height:100%;object-fit:cover}
+.dform{background:var(--s1);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:20px}
+fieldset{border:0;padding:0;margin:0;display:grid;gap:10px}
+legend{font-weight:700;font-size:15px;margin-bottom:10px;padding:0}
+.seg{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+.amts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.opt{position:relative}
+.opt input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.opt span{display:flex;align-items:center;justify-content:center;gap:8px;min-height:50px;padding:6px 10px;border-radius:14px;border:1.5px solid var(--line);font-weight:600;font-size:15px;text-align:center;white-space:nowrap;background:#000}
+.opt input:checked+span{border-color:var(--red);background:var(--red)}
+.opt input:focus-visible+span{outline:3px solid var(--redH);outline-offset:2px}
+.meth .opt span{justify-content:flex-start;padding:10px 14px;white-space:normal;text-align:left}
+.meth .opt b{width:30px;height:30px;border-radius:8px;display:grid;place-items:center;font-size:11px;font-weight:800;flex:none}
+label.f{font-weight:600;font-size:14.5px;display:grid;gap:6px}
+input.t,select,textarea{font:16px Poppins,sans-serif;padding:12px 14px;border-radius:12px;border:1.5px solid var(--line);background:#000;color:#fff;min-height:48px;width:100%}
+textarea{min-height:120px;resize:vertical}
+input.t:focus,select:focus,textarea:focus{outline:3px solid var(--redH);border-color:var(--red)}
+.row2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px}
+.check{display:flex;gap:10px;align-items:center;font-size:14.5px;min-height:44px}
+.check input{width:20px;height:20px;accent-color:var(--red)}
+.sum{display:flex;justify-content:space-between;align-items:baseline;gap:12px;border-top:1px solid var(--line);padding-top:16px;flex-wrap:wrap}
+.sum b{font-size:clamp(24px,3vw,32px);font-weight:800;white-space:nowrap}
+.err{color:var(--redH);font-size:14px;min-height:1em;margin:0}
+.notice{display:none;background:var(--s2);border:1px solid var(--line);border-left:4px solid var(--red);padding:16px 18px;border-radius:14px;font-size:15px}
+.notice.show{display:block}
+.notice p{margin:0 0 12px}
+.secure{font-size:13px;color:var(--soft);margin:0}
+.dhead{display:flex;gap:14px;align-items:center;padding-bottom:18px;border-bottom:1px solid var(--line)}
+.dhead img{width:48px;height:auto}.dhead b{display:block;font-size:19px;color:var(--red)}.dhead small{color:var(--soft);font-size:14px}
+.dsteps{margin:0;padding:0;list-style:none;counter-reset:s;display:grid;gap:14px}
+.dsteps li{counter-increment:s;display:grid;grid-template-columns:36px minmax(0,1fr);gap:14px;align-items:center;font-size:15.5px}
+.dsteps li::before{content:counter(s);width:36px;height:36px;border-radius:50%;border:2px solid var(--red);display:grid;place-items:center;font-weight:800}
+.btn.big{min-height:58px;font-size:17px;width:100%}
+.dhelp{font-size:14px;color:var(--soft);border-top:1px solid var(--line);padding-top:16px}.dhelp a{color:#fff;font-weight:600}
+@media(max-width:900px){.don .wrap{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:480px){.row2{grid-template-columns:minmax(0,1fr)}.amts{grid-template-columns:repeat(2,minmax(0,1fr))}}
+
+/* audiences + why */
+.aud{display:flex;flex-wrap:wrap;gap:10px;list-style:none;padding:0;margin:26px 0}
+.aud li{border:1.5px solid var(--line);padding:8px 18px;border-radius:999px;font-weight:500;font-size:15px}
+.why{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.why div{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:22px}
+.why div:first-child{grid-column:1/-1;background:var(--red);border-color:var(--red)}
+.why div:first-child h3,.why div:first-child p{color:#fff}
+.why h3{font-size:18px;margin-bottom:8px}.why p{margin:0;color:var(--soft);font-size:15.5px}
+@media(max-width:560px){.why{grid-template-columns:minmax(0,1fr)}}
+
+/* ambition */
+.amb{position:relative;text-align:center;overflow:hidden}
+.amb>img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.3}
+.amb .wrap{position:relative}
+.amb h2{max-width:20ch;margin:0 auto 22px;font-size:clamp(30px,4.4vw,54px)}
+.amb p{margin:0 auto 1em;color:#eee;font-size:17.5px}
+.places{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-top:28px}
+.places span{background:rgba(0,0,0,.7);border:1.5px solid #fff;padding:9px 20px;border-radius:999px;font-weight:600}
+
+/* contact */
+.contact .wrap{align-items:start}
+.chan{display:grid;gap:10px;margin:26px 0}
+.chan a,.chan div{display:grid;grid-template-columns:46px minmax(0,1fr);gap:0 14px;align-items:center;text-decoration:none;background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:13px 16px}
+.chan a:hover{border-color:var(--red)}
+.chan .ic{grid-row:1/3;width:46px;height:46px;border-radius:12px;display:grid;place-items:center;background:var(--red)}
+.chan .ic svg{width:22px;height:22px}
+.chan b{font-weight:700;font-size:15.5px}
+.chan small{color:var(--soft);font-size:14.5px;overflow-wrap:anywhere}
+.soc{display:flex;gap:10px;flex-wrap:wrap}
+.soc a{display:inline-flex;align-items:center;gap:10px;min-height:46px;padding:0 18px;border-radius:999px;border:1.5px solid var(--line);text-decoration:none;font-weight:600;font-size:14.5px}
+.soc a:hover{border-color:var(--red)}
+.soc svg{width:20px;height:20px}
+.cform{background:var(--s1);border:1px solid var(--line);border-radius:26px;padding:clamp(22px,3vw,36px);display:grid;gap:16px}
+.cform h3{font-size:22px}
+.send{display:none;gap:10px;flex-wrap:wrap;background:var(--s2);padding:16px;border-radius:14px}
+.send.show{display:flex}
+.send p{flex-basis:100%;margin:0 0 4px;font-size:15px}
+.wa{background:#1f8f4e}.wa:hover{background:#25a75c}
+
+footer{border-top:1px solid var(--line);padding:52px max(5vw,16px) 36px}
+footer .wrap{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr) minmax(0,1fr);gap:32px}
+footer img{width:120px;margin-bottom:18px}
+footer h4{font-weight:700;font-size:15px;margin:0 0 12px;color:var(--red)}
+footer p,footer a{color:var(--soft);font-size:14.5px;text-decoration:none;display:block;margin:0 0 8px;overflow-wrap:anywhere}
+footer a:hover{color:#fff}
+footer .base{grid-column:1/-1;border-top:1px solid var(--line);padding-top:20px;font-size:13.5px}
+@media(max-width:760px){footer .wrap{grid-template-columns:minmax(0,1fr)}}
+
+.last{background:var(--s2);border-left:4px solid var(--red);padding:10px 14px;border-radius:10px;font-size:15px;color:#fff!important}
+.last b{color:var(--red)}
+.stats{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:18px}
+.stats div{background:var(--s1);border:1px solid var(--line);border-radius:22px;padding:24px 26px}
+.stats b{display:block;font-size:clamp(40px,5vw,62px);font-weight:900;line-height:1;color:var(--red);white-space:nowrap}
+.stats span{display:block;margin-top:10px;font-weight:600;font-size:16px}
+.stats small{display:block;color:var(--soft);font-size:14px}
+.flyer{margin:28px 0 0;max-width:420px}
+.flyer img{width:100%;height:auto;border-radius:20px}
+.flyer figcaption{font-size:13.5px;color:var(--soft);margin-top:8px}
+.partners{list-style:none;padding:0;margin:36px 0 0;display:grid;grid-template-columns:repeat(auto-fill,minmax(200px,1fr));gap:16px}
+.partners li{background:#fff;border-radius:18px;height:150px;display:grid;place-items:center;padding:16px;overflow:hidden}
+.partners img{max-width:100%;max-height:118px;object-fit:contain}
+.pjoin{margin-top:24px;color:var(--soft)}.pjoin a{color:#fff;font-weight:600;text-decoration-color:var(--red);text-underline-offset:4px}
+@media(max-width:700px){.stats{grid-template-columns:minmax(0,1fr)}}
+
+/* christmas */
+#snow{position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:40;display:none}
+.xmas #snow.on{display:block}
+.snowbtn{position:fixed;left:16px;bottom:max(16px,env(safe-area-inset-bottom));z-index:41;width:46px;height:46px;border-radius:50%;border:1.5px solid rgba(255,255,255,.5);background:rgba(0,0,0,.72);color:#fff;display:grid;place-items:center;cursor:pointer;padding:0}
+.snowbtn svg{width:22px;height:22px}
+.snowbtn[aria-pressed=false]{color:#777;border-color:#444}
+.snowbtn:hover{border-color:var(--red)}
+.xmas .logo img{height:50px;margin-top:-10px}
+.xmas .seal img{width:52px;margin-top:-8px}
+.xmas footer img{width:116px}
+
+/* founder */
+.fteaser{display:flex;gap:16px;align-items:center;margin-top:30px;padding:14px 18px 14px 14px;border:1px solid var(--line);border-radius:20px;background:var(--s1);text-decoration:none;max-width:440px}
+.fteaser:hover{border-color:var(--red)}
+.fteaser img{width:72px;height:72px;border-radius:50%;object-fit:cover;object-position:50% 12%;flex:none;box-shadow:0 0 0 3px var(--red)}
+.fteaser small{display:block;color:var(--soft);font-size:13px}.fteaser b{display:block;font-size:19px;color:var(--red)}.fteaser em{font-style:normal;font-size:14px;text-decoration:underline;text-decoration-color:var(--red);text-underline-offset:4px}
+.fhero{border-top:0;padding-top:clamp(28px,4vw,56px)}
+.fhero .wrap{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,.85fr);gap:clamp(28px,5vw,72px);align-items:center}
+.back{display:inline-flex;align-items:center;gap:8px;min-height:44px;color:var(--soft);text-decoration:none;font-size:14.5px;font-weight:500;margin-bottom:14px}
+.back:hover{color:#fff}
+.fhero h1{font-size:clamp(42px,7vw,92px);line-height:.98}
+.roles{list-style:none;padding:0;margin:24px 0 0;display:flex;flex-wrap:wrap;gap:8px}
+.roles li{border:1.5px solid #fff;padding:7px 16px;border-radius:999px;font-weight:600;font-size:14.5px}
+.roles li:last-child{background:var(--red);border-color:var(--red)}
+.fl{margin-top:26px;font-size:clamp(18px,1.7vw,22px);color:#fff;font-weight:500}
+.fphoto{margin:0;position:relative;border-radius:24px 24px 24px 140px;overflow:hidden;aspect-ratio:595/860;background:var(--s2);box-shadow:12px 12px 0 var(--red)}
+.fphoto img{width:100%;height:100%;object-fit:cover;object-position:50% 0}
+.fphoto figcaption{position:absolute;right:14px;bottom:14px;background:rgba(0,0,0,.8);padding:10px 16px;border-radius:14px;text-align:right}
+.fphoto figcaption b{display:block;font-size:16px}.fphoto figcaption span{font-size:13px;color:var(--soft)}
+.fbody{max-width:760px}
+.fbody p{font-size:18px;line-height:1.75;max-width:none;margin:0 0 1.2em}
+.fbody .q{font:italic 800 clamp(24px,2.8vw,34px)/1.25 Poppins,sans-serif;color:var(--red);margin:1.4em 0;padding-left:22px;border-left:4px solid var(--red)}
+.fbody .sig{font-weight:700;color:#fff}
+.motto{text-align:center;background:linear-gradient(#000,#0d0d0d)}
+.m3{font:900 clamp(28px,4.6vw,58px)/1.12 Poppins,sans-serif;max-width:none;margin:0 0 18px}
+.m3 span{display:block}.m3 span:nth-child(2){color:var(--red)}
+.mcont{font:italic 800 20px Poppins,sans-serif;color:var(--soft);margin:0 auto 30px;max-width:none}
+@media(max-width:860px){.fhero .wrap{grid-template-columns:minmax(0,1fr)}.fphoto{max-width:420px;box-shadow:8px 8px 0 var(--red)}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip img{transition:none}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-wa" viewBox="0 0 24 24"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.3-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.1 5.1 0 0 0 1.1 2.7 11.6 11.6 0 0 0 4.4 3.9c1.6.7 2.3.8 3.1.6a2.6 2.6 0 0 0 1.7-1.2 2.1 2.1 0 0 0 .2-1.2c-.1-.1-.3-.2-.5-.3Z"/></symbol>
+  <symbol id="i-mail" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M3 6h18v12H3zM3 7l9 7 9-7"/></symbol>
+  <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+  <symbol id="i-pin" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" d="M12 21s-7-6.2-7-11.5a7 7 0 0 1 14 0C19 14.8 12 21 12 21Z"/><circle cx="12" cy="9.5" r="2.5" fill="currentColor"/></symbol>
+  <symbol id="i-fb" viewBox="0 0 24 24"><path fill="currentColor" d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H8v4h2v8h4v-8h3l1-4h-4V8.5c0-.3.2-.5.5-.5Z"/></symbol>
+  <symbol id="i-ig" viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="17.3" cy="6.7" r="1.2" fill="currentColor"/></symbol>
+  <symbol id="i-tt" viewBox="0 0 24 24"><path fill="currentColor" d="M16.5 3a5 5 0 0 0 4 4v3.3a8 8 0 0 1-4-1.2V15a6 6 0 1 1-6-6h.6v3.4a2.7 2.7 0 1 0 2.1 2.6V3Z"/></symbol>
+  <symbol id="i-heart" viewBox="0 0 24 24"><path fill="currentColor" d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.8-8 11-8 11Z"/></symbol>
+  <symbol id="i-lock" viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3" fill="none" stroke="currentColor" stroke-width="2"/></symbol>
+  <symbol id="i-l" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M15 5l-7 7 7 7"/></symbol>
+  <symbol id="i-r" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></symbol>
+</svg>
+
+<canvas id="snow" aria-hidden="true"></canvas>
+<button id="snowBtn" class="snowbtn" type="button" aria-pressed="true" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" d="M12 2v20M3.3 7l17.4 10M3.3 17L20.7 7M9 3.5l3 2.5 3-2.5M9 20.5l3-2.5 3 2.5M3 10.2l3.8.6L5.5 7.3M21 13.8l-3.8-.6 1.3 3.5M3 13.8l3.8-.6-1.3 3.5M21 10.2l-3.8.6 1.3-3.5"/></svg></button>
+<header>
+  <div class="nav">
+    <a class="logo" href="#top" aria-label="Nostress Agency"><img src="img/mark.png" data-x="img/mark-xmas.png" alt="" width="44" height="40"><span>NOSTRESS<i>AGENCY</i></span></a>
+    <nav class="links" id="links">
+      <a href="#agence" data-i="nav1"></a>
+      <a href="#fondateur" data-i="nav8"></a>
+      <a href="#expertises" data-i="nav2"></a>
+      <a href="#methode" data-i="nav3"></a>
+      <a href="#realisations" data-i="nav4"></a>
+      <a href="#galerie" data-i="nav5"></a>
+      <a href="#don" data-i="nav6"></a>
+      <a href="#contact" data-i="nav7"></a>
+    </nav>
+    <div class="lang" role="group" aria-label="Langue / Language"><button data-l="fr" aria-pressed="true" lang="fr">FR</button><button data-l="en" aria-pressed="false" lang="en">EN</button></div>
+    <button class="btn menu" id="menuBtn" aria-expanded="false" aria-controls="links" data-i="menu"></button>
+    <a class="btn cta" href="#contact" data-i="cta"></a>
+  </div>
+</header>
+
+<main id="top">
+<div id="home">
+<section class="band hero">
+  <div class="wrap">
+    <div>
+      <span class="kick" data-i="kick"></span>
+      <h1 data-i="h1"></h1>
+      <p class="lede" data-i="heroP"></p>
+      <div class="acts">
+        <a class="btn" href="#contact" data-i="heroB1"></a>
+        <a class="btn ghost" href="#don"><svg><use href="#i-heart"/></svg><span data-i="heroB2"></span></a>
+      </div>
+    </div>
+    <div class="mosaic">
+      <figure><img src="img/hero.jpg" alt="1 Repas pour tous : atelier cuisine avec les enfants" fetchpriority="high"><figcaption>1 Repas pour tous</figcaption></figure>
+      <figure><img src="img/mbole.jpg" alt="Mbolé Expérience"><figcaption>Mbolé Expérience</figcaption></figure>
+      <figure><img src="img/duo.jpg" alt="L’équipe 1 Repas pour tous"><figcaption>1 Repas pour tous</figcaption></figure>
+      <div class="seal" aria-hidden="true"><img src="img/mark.png" data-x="img/mark-xmas.png" alt=""></div>
+    </div>
+  </div>
+</section>
+<div class="ticker"><span data-i="t1"></span><span data-i="t2"></span><span data-i="t3"></span></div>
+
+<section class="band" id="repas">
+  <div class="wrap">
+    <span class="kick" data-i="spK"></span>
+    <h2 data-i="spH"></h2>
+    <p class="lede" style="margin-top:14px" data-i="spP"></p>
+    <article class="feature">
+      <div class="ph"><img src="img/table.jpg" alt="1 Repas pour tous" loading="lazy"></div>
+      <div class="txt">
+        <span class="badge" data-i="fB"></span>
+        <h3>1 Repas pour tous</h3>
+        <p data-i="fP"></p>
+        <p class="last"><b data-i="lastL"></b> <span data-i="lastT"></span></p>
+        <ul class="facts" id="facts"></ul>
+        <div class="btns">
+          <a class="btn" href="#don"><svg><use href="#i-heart"/></svg><span data-i="fD"></span></a>
+          <button class="btn ghost" data-go="repas" data-i="fG"></button>
+        </div>
+      </div>
+    </article>
+    <div class="stats" id="stats"></div>
+  </div>
+</section>
+
+<section class="band" id="agence">
+  <div class="wrap two">
+    <div>
+      <h2 data-i="aH"></h2>
+      <p class="lede" style="margin-top:20px" data-i="aP1"></p>
+      <p data-i="aP2"></p>
+      <p class="manifest" data-i="aM"></p>
+      <a class="fteaser" href="#fondateur"><img src="img/founder.jpg" alt="Towa Danike" width="72" height="72" loading="lazy"><span><small data-i="ftK"></small><b>Towa Danike</b><em data-i="ftL"></em></span></a>
+    </div>
+    <div class="trio">
+      <div><h3 data-i="mT"></h3><p data-i="mP"></p></div>
+      <div><h3 data-i="vT"></h3><p data-i="vP"></p></div>
+      <div><h3 data-i="pT"></h3><p data-i="pP"></p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="expertises">
+  <div class="wrap">
+    <h2 data-i="eH"></h2>
+    <p class="lede" style="margin-top:14px" data-i="eP"></p>
+    <div class="tabs">
+      <div class="tablist" role="tablist" id="tablist"></div>
+      <div id="panels"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="methode">
+  <div class="wrap">
+    <h2>Nostress Experience Method</h2>
+    <p class="lede" style="margin-top:14px" data-i="meP"></p>
+    <ol class="route" id="route"></ol>
+    <p class="conv" data-i="meC"></p>
+  </div>
+</section>
+
+<section class="band" id="realisations">
+  <div class="wrap">
+    <h2 data-i="rH"></h2>
+    <p class="lede" style="margin-top:14px" data-i="rP"></p>
+    <div class="grid3" id="cards"></div>
+  </div>
+</section>
+
+<section class="band" id="galerie">
+  <div class="wrap">
+    <div class="ghead">
+      <div>
+        <h2 data-i="gH"></h2>
+        <p class="lede" style="margin:14px 0 0" data-i="gP"></p>
+      </div>
+      <div class="arrows"><button id="prev"><svg><use href="#i-l"/></svg></button><button id="next"><svg><use href="#i-r"/></svg></button></div>
+    </div>
+    <div class="filters" id="filters" role="group"></div>
+    <div class="strip" id="strip" tabindex="0"></div>
+    <p class="gnote" data-i="gN"></p>
+  </div>
+</section>
+<dialog id="lb">
+  <img id="lbImg" alt="">
+  <div class="lbbar"><button id="lbPrev" data-i="lbP"></button><span id="lbCount"></span><button id="lbNext" data-i="lbN"></button><button id="lbClose" data-i="lbC"></button></div>
+</dialog>
+
+<section class="band don" id="don">
+  <div class="wrap">
+    <div>
+      <span class="kick" data-i="dK"></span>
+      <h2 data-i="dH"></h2>
+      <p class="lede" style="margin-top:18px" data-i="dP1"></p>
+      <p data-i="dP2"></p>
+      <figure class="flyer"><img src="img/flyer.jpg" alt="Affiche 1 Repas pour tous, 24 mai, tour de ville dans Douala" loading="lazy" width="719" height="1080"><figcaption data-i="flyC"></figcaption></figure>
+    </div>
+    <div class="dform">
+      <div class="dhead"><img src="img/mark.png" alt="" width="48" height="44"><div><b>1 Repas pour tous</b><small data-i="dVia"></small></div></div>
+      <ol class="dsteps"><li data-i="dS1"></li><li data-i="dS2"></li><li data-i="dS3"></li></ol>
+      <a class="btn big" href="https://lbpay.loopingbinary.com/pay/faire-une-don-728i" target="_blank" rel="noopener"><svg><use href="#i-heart"/></svg><span data-i="dGo"></span></a>
+      <p class="secure"><svg width="14" height="14" style="vertical-align:-2px"><use href="#i-lock"/></svg> <span data-i="dSec"></span></p>
+      <div class="dhelp"><span data-i="dHelp"></span> <a href="https://wa.me/237696764331" target="_blank" rel="noopener">WhatsApp : +237 696 76 43 31</a></div>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="partenaires">
+  <div class="wrap">
+    <h2 data-i="paH"></h2>
+    <p class="lede" style="margin-top:14px" data-i="paP"></p>
+    <ul class="partners">
+      <li><img src="img/p-icon.jpg" alt="The Icon by K&amp;M" loading="lazy"></li>
+      <li><img src="img/p-luca.jpg" alt="Luca Tapis" loading="lazy"></li>
+      <li><img src="img/p-itech.jpg" alt="I-Tech Cameroun, Phones House" loading="lazy"></li>
+    </ul>
+    <p class="pjoin"><span data-i="paJ"></span> <a href="#contact" data-i="paC"></a></p>
+  </div>
+</section>
+
+<section class="band" id="pourquoi">
+  <div class="wrap two">
+    <div>
+      <h2 data-i="wwH"></h2>
+      <p class="lede" style="margin-top:18px" data-i="wwP"></p>
+      <ul class="aud" id="aud"></ul>
+      <p data-i="wwC"></p>
+    </div>
+    <div>
+      <h2 style="margin-bottom:24px" data-i="whyH"></h2>
+      <div class="why" id="why"></div>
+    </div>
+  </div>
+</section>
+
+<section class="band amb">
+  <img src="img/k-street.jpg" alt="" loading="lazy">
+  <div class="wrap">
+    <h2 data-i="amH"></h2>
+    <p data-i="amP1"></p>
+    <p data-i="amP2"></p>
+    <div class="places"><span>Douala, Cameroun</span><span data-i="pl2"></span><span data-i="pl3"></span></div>
+  </div>
+</section>
+
+<section class="band contact" id="contact">
+  <div class="wrap two">
+    <div>
+      <h2 data-i="cH"></h2>
+      <p class="lede" style="margin-top:18px" data-i="cP"></p>
+      <div class="chan">
+        <a href="https://wa.me/237696764331" target="_blank" rel="noopener"><span class="ic"><svg><use href="#i-wa"/></svg></span><b>WhatsApp</b><small>+237 696 76 43 31</small></a>
+        <a href="tel:+237696764331"><span class="ic"><svg><use href="#i-tel"/></svg></span><b data-i="cTel"></b><small>+237 696 76 43 31</small></a>
+        <a href="mailto:Nostress01995@gmail.com"><span class="ic"><svg><use href="#i-mail"/></svg></span><b>E-mail</b><small>Nostress01995@gmail.com</small></a>
+        <div><span class="ic"><svg><use href="#i-pin"/></svg></span><b>Douala, Cameroun</b><small data-i="cIntl"></small></div>
+      </div>
+      <p style="font-weight:600;margin-bottom:12px" data-i="cFollow"></p>
+      <div class="soc" id="soc"></div>
+    </div>
+    <form class="cform" id="cform" novalidate>
+      <h3 data-i="fH"></h3>
+      <div class="row2">
+        <label class="f" for="f-name"><span data-i="fName"></span><input class="t" id="f-name" name="name" autocomplete="name"></label>
+        <label class="f" for="f-org"><span data-i="fOrg"></span><input class="t" id="f-org" name="org" autocomplete="organization"></label>
+      </div>
+      <div class="row2">
+        <label class="f" for="f-type"><span data-i="fType"></span><select id="f-type" name="type"></select></label>
+        <label class="f" for="f-need"><span data-i="fNeed"></span><select id="f-need" name="need"></select></label>
+      </div>
+      <label class="f" for="f-msg"><span data-i="fMsg"></span><textarea id="f-msg" name="msg"></textarea></label>
+      <p class="err" id="err" role="alert"></p>
+      <button class="btn" type="submit" data-i="fSub"></button>
+      <div class="send" id="send" role="status">
+        <p data-i="fReady"></p>
+        <a class="btn wa" id="sendWa" target="_blank" rel="noopener"><svg><use href="#i-wa"/></svg><span data-i="fWa"></span></a>
+        <a class="btn ghost" id="sendMail"><svg><use href="#i-mail"/></svg><span data-i="fMail"></span></a>
+      </div>
+    </form>
+  </div>
+</section>
+</div>
+<section id="fondateur" hidden>
+  <div class="fhero band">
+    <div class="wrap">
+      <div class="ftext">
+        <a class="back" href="#top" data-i="back"></a>
+        <span class="kick" data-i="fK"></span>
+        <h1 data-i="fH1"></h1>
+        <ul class="roles" id="roles"></ul>
+        <p class="lede fl" data-i="fLead"></p>
+      </div>
+      <figure class="fphoto"><img src="img/founder.jpg" alt="Towa Danike, fondateur de Nostress" width="595" height="952"><figcaption><b>Towa Danike</b><span data-i="fCap"></span></figcaption></figure>
+    </div>
+  </div>
+  <div class="band">
+    <div class="wrap fbody" id="fbody"></div>
+  </div>
+  <div class="band motto">
+    <div class="wrap">
+      <p class="m3" id="motto"></p>
+      <p class="mcont" data-i="fCont"></p>
+      <div class="acts" style="justify-content:center">
+        <a class="btn" href="#contact" data-i="fC1"></a>
+        <a class="btn ghost" href="#don"><svg><use href="#i-heart"/></svg><span data-i="heroB2"></span></a>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <img src="img/logo.png" data-x="img/logo-xmas.png" alt="Nostress Agency" width="120" height="131">
+      <p data-i="ftP"></p>
+    </div>
+    <div>
+      <h4>Contact</h4>
+      <a href="https://wa.me/237696764331" target="_blank" rel="noopener">WhatsApp : +237 696 76 43 31</a>
+      <a href="mailto:Nostress01995@gmail.com">Nostress01995@gmail.com</a>
+      <p>Douala, Cameroun</p>
+    </div>
+    <div>
+      <h4 data-i="ftS"></h4>
+      <div id="socF"></div>
+    </div>
+    <p class="base">© <span id="yr"></span> Nostress Agency. <span data-i="ftR"></span></p>
+  </div>
+</footer>
+
+<script>
+{
+/* ---------- Textes FR / EN ---------- */
+const T={
+fr:{nav1:"L’agence",nav2:"Expertises",nav3:"Méthode",nav4:"Réalisations",nav5:"Galerie",nav6:"Faire un don",nav7:"Contact",nav8:"Le fondateur",snowOn:"Arrêter la neige",snowOff:"Faire tomber la neige",menu:"Menu",cta:"Parlons projet",ftK:"Le fondateur",ftL:"Lire son histoire",back:"← Retour à l’accueil",fK:"Fondateur et CEO de Nostress Agency",fH1:"Je suis Towa Danike",fLead:"Je ne suis pas simplement à la recherche de la réussite personnelle. Je veux donner un sens à ma vie en contribuant à rendre celle des autres meilleure.",fCap:"Fondateur, Nostress Agency",fCont:"Ma mission continue.",fC1:"Travailler avec Nostress",tF:"Towa Danike, fondateur | Nostress Agency",
+kick:"Agence d’activation à impact humain, Douala",h1:"Faire grandir les marques en changeant le monde.",
+heroP:"Les marques peuvent faire bien plus que vendre. Elles peuvent rassembler, inspirer, mobiliser et contribuer à transformer la société. Nous concevons les stratégies, les expériences et les activations qui le rendent possible.",
+heroB1:"Discutons de vos objectifs",heroB2:"Soutenir 1 Repas pour tous",t1:"Des idées aux concepts",t2:"Des concepts aux expériences",t3:"Des expériences à l’impact",
+aH:"L’humain au cœur du développement des marques.",aP1:"Nostress Agency évolue à la rencontre du marketing, de la communication, du divertissement, de l’événementiel, de l’engagement communautaire et de l’action à impact humain.",
+aP2:"Nous accompagnons entreprises, marques, personnalités et organisations dans la compréhension de leurs enjeux, la construction de leur positionnement et le déploiement d’activations adaptées à leurs objectifs. Notre approche : créer des connexions significatives entre les marques et les populations, et transformer les opportunités commerciales en expériences porteuses de valeur.",
+aM:"Nous croyons au pouvoir des connexions humaines.",mT:"Notre mission",mP:"Faire grandir les marques et les organisations en concevant des stratégies et des activations qui génèrent de la valeur économique, sociale et humaine.",
+vT:"Notre vision",vP:"Contribuer à un écosystème où les marques deviennent des actrices de transformation positive, et devenir une référence internationale des activations à impact humain.",
+pT:"Notre philosophie",pP:"Une marque se construit aussi par les expériences qu’elle fait vivre, les relations qu’elle entretient et ce qu’elle apporte à son environnement. L’activation crée des rencontres, suscite des émotions et transforme les intentions en actions.",
+eH:"Cinq domaines d’expertise complémentaires",eP:"De la réflexion stratégique jusqu’au terrain, chaque domaine nourrit les autres.",core:"Le cœur de notre positionnement",
+meP:"Une approche structurée pour transformer les ambitions en actions, et les actions en résultats.",meC:"Les meilleures stratégies sont celles qui se concrétisent et produisent un impact mesurable.",
+rH:"Nos autres expériences",rP:"Des concepts qui associent créativité, culture, divertissement et engagement humain.",
+fB:"Activation à impact humain",fP:"Une initiative engagée dans la lutte contre la faim. Elle mobilise les marques, les entreprises, les communautés et les partenaires autour d’actions concrètes en faveur de l’accès à l’alimentation.",
+fD:"Faire un don",fG:"Voir les photos",spK:"Notre action phare",spH:"1 Repas pour tous : l’activation qui change des vies.",spP:"Nous sommes une agence d’activation : nous faisons grandir les marques en changeant le monde. 1 Repas pour tous en est la preuve concrète, une action humanitaire qui rassemble les marques, les partenaires et les communautés autour des personnes dans le besoin.",lastL:"Dernière édition : 24 mai.",lastT:"Un tour de ville dans Douala pour distribuer les repas.",flyC:"Affiche de la dernière édition de 1 Repas pour tous.",paH:"Nos partenaires",paP:"Ils soutiennent nos activations et partagent notre vision d’un impact humain.",paJ:"Vous souhaitez rejoindre l’aventure ?",paC:"Devenez partenaire",photos:"Voir les photos",
+gH:"Nos événements en images",gP:"Sur le terrain, de jour comme de nuit.",gN:"Touchez une photo pour l’agrandir.",all:"Tout",lbP:"Précédente",lbN:"Suivante",lbC:"Fermer",prev:"Photos précédentes",next:"Photos suivantes",
+dK:"1 Repas pour tous",dH:"Soutenez la lutte contre la faim.",dP1:"Vos dons servent à donner de l’espoir et du sourire aux personnes dans le besoin.",
+dP2:"Le don se fait en quelques secondes sur notre page de paiement sécurisée.",dVia:"Paiement sécurisé par LB Pay",dS1:"Cliquez sur « Faire un don »",dS2:"Choisissez votre montant et votre moyen de paiement",dS3:"Validez : vous recevez la confirmation de votre don",dGo:"Faire un don",dSec:"Vous êtes redirigé vers la page de paiement sécurisée LB Pay. Nostress ne voit ni ne conserve vos données bancaires.",dHelp:"Une question sur votre don ?",
+wwH:"Avec qui travaillons-nous ?",wwP:"Avec celles et ceux qui veulent développer leur visibilité, renforcer leur attractivité, mobiliser leurs publics ou porter des initiatives qui ont du sens.",
+wwC:"Nous croyons à la force des collaborations entre acteurs économiques et initiatives à impact humain.",whyH:"Pourquoi Nostress Agency ?",
+amH:"Des marques partenaires du progrès humain.",amP1:"Nous voulons démontrer qu’il est possible de développer une marque, de créer de la richesse, de mobiliser des communautés et de contribuer à résoudre des problèmes humains grâce à des activations intelligentes et créatives.",
+amP2:"Notre ambition dépasse les frontières.",pl2:"Marchés africains",pl3:"International",
+cH:"Et si nous faisions grandir votre marque ensemble ?",cP:"Vous êtes une entreprise, une marque, un artiste, une institution ou une organisation ? Parlez-nous de votre projet : nous vous accompagnons de la réflexion stratégique à la réalisation de vos activations.",
+cTel:"Téléphone",cIntl:"Ouverture à l’international",cFollow:"Suivez Nostress Agency",
+fH:"Décrivez votre projet",fName:"Nom complet",fOrg:"Structure",fType:"Vous êtes",fNeed:"Votre besoin",fMsg:"Votre projet",fSub:"Préparer mon message",
+fReady:"Votre message est prêt. Choisissez comment l’envoyer :",fWa:"Envoyer sur WhatsApp",fMail:"Envoyer par e-mail",eName:"Indiquez votre nom.",eMsg:"Décrivez votre projet en quelques mots.",unsure:"Je ne sais pas encore",
+ftP:"Agence d’activation à impact humain. Faire grandir les marques en changeant le monde.",ftS:"Réseaux sociaux",ftR:"Tous droits réservés.",
+msgHi:"Bonjour Nostress Agency,",msgMe:"Je suis",msgNeed:"Besoin",msgDon:"Je souhaite faire un don à 1 Repas pour tous",msgM:"Moyen",
+title:"Nostress Agency | Agence d’activation à impact humain"},
+en:{nav1:"The agency",nav2:"Expertise",nav3:"Method",nav4:"Work",nav5:"Gallery",nav6:"Donate",nav7:"Contact",nav8:"The founder",snowOn:"Stop the snow",snowOff:"Let it snow",menu:"Menu",cta:"Start a project",ftK:"The founder",ftL:"Read his story",back:"← Back to home",fK:"Founder and CEO of Nostress Agency",fH1:"I am Towa Danike",fLead:"I am not simply chasing personal success. I want to give my life meaning by helping make other people’s lives better.",fCap:"Founder, Nostress Agency",fCont:"My mission continues.",fC1:"Work with Nostress",tF:"Towa Danike, founder | Nostress Agency",
+kick:"Human-impact activation agency, Douala",h1:"Growing brands while changing the world.",
+heroP:"Brands can do far more than sell. They can bring people together, inspire, mobilise and help transform society. We design the strategies, experiences and activations that make it happen.",
+heroB1:"Let’s talk about your goals",heroB2:"Support 1 Repas pour tous",t1:"From ideas to concepts",t2:"From concepts to experiences",t3:"From experiences to impact",
+aH:"People at the heart of brand growth.",aP1:"Nostress Agency works where marketing, communication, entertainment, events, community engagement and human-impact action meet.",
+aP2:"We help companies, brands, public figures and organisations understand their challenges, build their positioning and roll out activations tailored to their goals. Our approach: create meaningful connections between brands and people, and turn business opportunities into experiences that create value.",
+aM:"We believe in the power of human connection.",mT:"Our mission",mP:"To grow brands and organisations by designing strategies and activations that create economic, social and human value.",
+vT:"Our vision",vP:"To help build an ecosystem where brands drive positive change, and to become an international reference for human-impact activations.",
+pT:"Our philosophy",pP:"A brand is also built through the experiences it creates, the relationships it keeps and what it gives back to its community. Activation creates encounters, sparks emotion and turns intentions into action.",
+eH:"Five complementary areas of expertise",eP:"From strategic thinking to the field, each area strengthens the others.",core:"The heart of what we do",
+meP:"A structured approach to turn ambitions into action, and action into results.",meC:"The best strategies are the ones that come to life and deliver measurable impact.",
+rH:"More of our experiences",rP:"Concepts that combine creativity, culture, entertainment and human engagement.",
+fB:"Human-impact activation",fP:"An initiative committed to fighting hunger. It brings brands, companies, communities and partners together around concrete action for access to food.",
+fD:"Donate",fG:"See the photos",spK:"Our flagship initiative",spH:"1 Repas pour tous: the activation that changes lives.",spP:"We are an activation agency: we grow brands while changing the world. 1 Repas pour tous is the living proof, a humanitarian action that brings brands, partners and communities together for people in need.",lastL:"Last edition: 24 May.",lastT:"A tour of Douala to hand out meals.",flyC:"Poster for the last edition of 1 Repas pour tous.",paH:"Our partners",paP:"They support our activations and share our vision of human impact.",paJ:"Want to join the adventure?",paC:"Become a partner",photos:"See the photos",
+gH:"Our events in pictures",gP:"On the ground, by day and by night.",gN:"Tap a photo to enlarge it.",all:"All",lbP:"Previous",lbN:"Next",lbC:"Close",prev:"Previous photos",next:"Next photos",
+dK:"1 Repas pour tous",dH:"Help fight hunger.",dP1:"Your donations bring hope and smiles to people in need.",
+dP2:"Donating takes a few seconds on our secure payment page.",dVia:"Secure payment by LB Pay",dS1:"Click “Donate now”",dS2:"Choose your amount and payment method",dS3:"Confirm: you’ll receive confirmation of your donation",dGo:"Donate now",dSec:"You’ll be taken to the secure LB Pay payment page. Nostress never sees or stores your payment details.",dHelp:"A question about your donation?",
+wwH:"Who do we work with?",wwP:"With anyone who wants to grow their visibility, become more attractive, mobilise their audience or lead meaningful initiatives.",
+wwC:"We believe in the power of collaboration between businesses and human-impact initiatives.",whyH:"Why Nostress Agency?",
+amH:"Brands as partners in human progress.",amP1:"We want to show that it is possible to grow a brand, create wealth, mobilise communities and help solve human problems through smart, creative activations.",
+amP2:"Our ambition goes beyond borders.",pl2:"African markets",pl3:"International",
+cH:"Shall we grow your brand together?",cP:"Are you a company, a brand, an artist, an institution or an organisation? Tell us about your project: we support you from strategy through to delivering your activations.",
+cTel:"Phone",cIntl:"Working internationally",cFollow:"Follow Nostress Agency",
+fH:"Tell us about your project",fName:"Full name",fOrg:"Organisation",fType:"You are",fNeed:"What you need",fMsg:"Your project",fSub:"Prepare my message",
+fReady:"Your message is ready. Choose how to send it:",fWa:"Send on WhatsApp",fMail:"Send by email",eName:"Enter your name.",eMsg:"Describe your project in a few words.",unsure:"Not sure yet",
+ftP:"Human-impact activation agency. Growing brands while changing the world.",ftS:"Social media",ftR:"All rights reserved.",
+msgHi:"Hello Nostress Agency,",msgMe:"I am",msgNeed:"Need",msgDon:"I would like to donate to 1 Repas pour tous",msgM:"Method",
+title:"Nostress Agency | Human-impact activation agency"}
+};
+const DATA={
+fr:{
+D:[["Stratégie & positionnement","Identifier vos opportunités, clarifier votre identité et définir les stratégies nécessaires à votre développement.",["Diagnostic stratégique et commercial","Positionnement de marque","Stratégie de développement","Conception de concepts","Conseil et accompagnement stratégique"]],
+["Communication & visibilité","Des dispositifs qui renforcent votre image, accroissent votre visibilité et créent des relations durables avec vos publics.",["Stratégie de communication","Campagnes de visibilité","Création de contenus","Marketing d’influence","Relations publiques","Communication digitale et événementielle"]],
+["Conception & production d’expériences","Des expériences qui rapprochent les marques de leurs publics et créent des moments mémorables.",["Événements de marque","Festivals et expériences culturelles","Concepts de divertissement","Expériences immersives","Événements communautaires","Production événementielle"]],
+["Activations à impact humain","Des activations qui utilisent la puissance des marques, des communautés et des expériences collectives pour répondre à des enjeux humains et sociaux.",["Activations de marque","Activations commerciales","Activations terrain","Jeux d’activation participatifs","Mobilisation communautaire","Campagnes de sensibilisation","Activations solidaires et humanitaires","Initiatives à impact social"]],
+["Développement & partenariats","Créer de nouvelles opportunités de croissance et de collaboration, puis mesurer ce qui fonctionne.",["Développement commercial","Acquisition et fidélisation","Recherche de partenaires stratégiques","Développement de communautés","Sponsoring et partenariats","Accompagnement opérationnel","Suivi et mesure des performances"]]],
+M:[["Diagnostiquer","Comprendre les besoins, les enjeux, les difficultés et les opportunités de développement."],["Positionner","Définir une identité, une direction stratégique et des objectifs clairs."],["Communiquer","Construire les messages et les dispositifs qui attirent l’attention et touchent les bonnes audiences."],["Activer","Concevoir et déployer des expériences, des campagnes et des actions qui mobilisent les publics."],["Mesurer","Évaluer les performances, les retombées et la valeur créée."],["Développer","Optimiser les actions, renforcer les relations et construire de nouvelles opportunités."]],
+stats:[["2 000","repas distribués",""],["2 000","personnes touchées",""],["2 000","kits distribués","sacs, habits et plus"]],
+facts:["Ateliers cuisine","Jeux d’activation","Distribution de kits","Partenaires et sponsors"],
+C:[["Rassemblement urbain","Musique, divertissement et convivialité : une expérience pensée pour créer du lien et valoriser les initiatives locales."],["Expérience culturelle et musicale","Valoriser le Mbolé, son identité et son potentiel artistique, en connectant culture, divertissement, marques et communautés."],["Rapprochement culturel","Gastronomie, histoire, spiritualité, art et divertissement pour créer des passerelles entre le Bénin et le Cameroun."]],
+aud:["Entreprises et grandes marques","PME et entrepreneurs","Marques de divertissement","Artistes et personnalités publiques","Institutions et organisations","Associations et ONG","Organisations culturelles et communautaires"],
+W:[["Une vision au-delà de la visibilité","Nous ne cherchons pas seulement à rendre les marques visibles : nous leur permettons de créer des connexions et de développer leur valeur."],["Une approche stratégique","Chaque activation part d’un objectif et répond à un besoin identifié."],["La force de l’expérience","Nous transformons les idées en expériences qui suscitent l’intérêt et mobilisent les communautés."],["L’humain au centre","Les marques peuvent devenir des leviers de transformation positive."],["Une culture du résultat","Nous recherchons des retombées concrètes, mesurables et durables."]],
+roles:["Entrepreneur social","Stratège en activation à impact humain","Bâtisseur de changement"],
+motto:["Dieu devant.","L’humain au cœur.","L’action comme langage."],
+F:[["","Je crois que Dieu m’a donné une mission : rassembler les hommes, créer des opportunités, faire grandir les marques et transformer les idées en actions qui changent des vies."],["","Je veux construire quelque chose qui me dépasse. Quelque chose qui ne se limite ni à un pays, ni à une génération."],["","À travers Nostress, je veux démontrer qu’il est possible de concilier entrepreneuriat, création de valeur et impact humain. Je veux faire de l’activation un véritable instrument de transformation sociale."],["","Je sais que le chemin sera exigeant. Il y aura des obstacles, des doutes, des échecs et des moments de solitude. Mais je refuse de laisser mes distractions être plus grandes que ma mission."],["","Je dois apprendre, travailler, me discipliner, rencontrer les bonnes personnes et surtout passer à l’action."],["q","Je ne suis pas obligé de tout accomplir aujourd’hui. Je dois simplement faire chaque jour un pas dans la bonne direction."],["","Je veux que mon travail parle, que mes actions inspirent et que les personnes rencontrées sur mon chemin repartent avec quelque chose de meilleur."],["","Mon ambition est de contribuer à construire un monde où l’amour est au centre de tout, où personne n’est oublié et où l’entrepreneuriat devient aussi un moyen de servir l’humanité."],["q","Je ne cours pas seulement après la richesse, la reconnaissance ou le succès. Je construis une œuvre."],["sig","Je suis Towa Danike. Je suis un entrepreneur, un rassembleur et un bâtisseur de changement."],["","Je n’ai pas besoin d’être déjà grand pour commencer à accomplir de grandes choses."],["","J’ai besoin de foi, de discipline, de courage et de constance."]],
+types:["Une entreprise ou une marque","Une PME ou un entrepreneur","Un artiste ou une personnalité","Une institution","Une association ou une ONG","Une organisation culturelle"]},
+en:{
+D:[["Strategy & positioning","Identify your opportunities, clarify your identity and define the strategies you need to grow.",["Strategic and commercial diagnosis","Brand positioning","Growth strategy","Concept design","Strategic advice and support"]],
+["Communication & visibility","Campaigns and tools that strengthen your image, increase your visibility and build lasting relationships with your audiences.",["Communication strategy","Visibility campaigns","Content creation","Influencer marketing","Public relations","Digital and event communication"]],
+["Experience design & production","Experiences that bring brands closer to their audiences and create memorable moments.",["Brand events","Festivals and cultural experiences","Entertainment concepts","Immersive experiences","Community events","Event production"]],
+["Human-impact activations","Activations that use the power of brands, communities and shared experiences to address human and social challenges.",["Brand activations","Commercial activations","Field activations","Participatory activation games","Community mobilisation","Awareness campaigns","Solidarity and humanitarian activations","Social-impact initiatives"]],
+["Growth & partnerships","Create new opportunities for growth and collaboration, then measure what works.",["Business development","Acquisition and loyalty","Finding strategic partners","Community building","Sponsorship and partnerships","Operational support","Performance tracking and measurement"]]],
+M:[["Diagnose","Understand needs, challenges, obstacles and growth opportunities."],["Position","Define an identity, a strategic direction and clear goals."],["Communicate","Build the messages and channels that capture attention and reach the right audiences."],["Activate","Design and roll out experiences, campaigns and actions that mobilise people."],["Measure","Assess performance, reach and the value created."],["Grow","Optimise actions, strengthen relationships and build new opportunities."]],
+stats:[["2,000","meals served",""],["2,000","people reached",""],["2,000","kits handed out","bags, clothes and more"]],
+facts:["Cooking workshops","Activation games","Kit distributions","Partners and sponsors"],
+C:[["Urban gathering","Music, entertainment and good company: an experience designed to bring people together and showcase local initiatives."],["Cultural and music experience","Celebrating Mbolé, its identity and artistic potential, by connecting culture, entertainment, brands and communities."],["Cultural exchange","Food, history, spirituality, art and entertainment to build bridges between Benin and Cameroon."]],
+aud:["Companies and major brands","SMEs and entrepreneurs","Entertainment brands","Artists and public figures","Institutions and organisations","Associations and NGOs","Cultural and community organisations"],
+W:[["A vision beyond visibility","We don’t just make brands visible: we help them build connections and grow their value."],["A strategic approach","Every activation starts from a goal and answers an identified need."],["The power of experience","We turn ideas into experiences that spark interest and mobilise communities."],["People at the centre","Brands can become drivers of positive change."],["A results culture","We aim for concrete, measurable and lasting outcomes."]],
+roles:["Social entrepreneur","Human-impact activation strategist","Builder of change"],
+motto:["God first.","People at the heart.","Action as my language."],
+F:[["","I believe God has given me a mission: to bring people together, create opportunities, grow brands and turn ideas into actions that change lives."],["","I want to build something bigger than myself. Something not limited to one country or one generation."],["","Through Nostress, I want to show that entrepreneurship, value creation and human impact can go hand in hand. I want to make activation a real instrument of social transformation."],["","I know the road will be demanding. There will be obstacles, doubts, failures and moments of loneliness. But I refuse to let my distractions be bigger than my mission."],["","I must learn, work, discipline myself, meet the right people and, above all, take action."],["q","I don’t have to accomplish everything today. I simply have to take one step in the right direction every day."],["","I want my work to speak, my actions to inspire, and the people I meet along the way to leave with something better."],["","My ambition is to help build a world where love is at the centre of everything, where no one is forgotten, and where entrepreneurship also becomes a way to serve humanity."],["q","I am not just chasing wealth, recognition or success. I am building a life’s work."],["sig","I am Towa Danike. I am an entrepreneur, a unifier and a builder of change."],["","I don’t need to be great already to start doing great things."],["","I need faith, discipline, courage and consistency."]],
+types:["A company or brand","An SME or entrepreneur","An artist or public figure","An institution","An association or NGO","A cultural organisation"]}
+};
+const CARDS=[{t:"King Street Party",img:"k-star",go:"ksp"},{t:"Mbolé Expérience",img:"mbole",go:"mbole"},{t:"Le Bénin à Douala",art:1}];
+const BENIN=`<svg viewBox="0 0 400 300" preserveAspectRatio="xMidYMid slice"><rect width="400" height="300" fill="#111"/><circle cx="150" cy="150" r="88" fill="none" stroke="#fff" stroke-width="10"/><circle cx="250" cy="150" r="88" fill="none" stroke="#ed0a0a" stroke-width="10"/><circle cx="200" cy="150" r="14" fill="#fff"/></svg>`;
+const G=[
+ ["repas","cook","l"],["ksp","k-fist","p"],["mbole","mbole","l"],["ksp","k-globe","l"],["repas","mic","l"],["ksp","k-duo","p"],["repas","kids","l"],["ksp","k-star","l"],["ksp","k-spark","p"],["repas","race","l"],["ksp","k-sofa","l"],["ksp","k-gg","p"],["repas","team","l"],["ksp","k-bucket","p"],["repas","dress","l"],["ksp","k-smoke","l"],["ksp","k-bw","p"],["repas","group","l"],["ksp","k-selfie","p"],["ksp","k-boom","l"],["repas","gift","l"],["ksp","k-champ","p"],["ksp","k-street","l"],["repas","games","l"],["ksp","k-sign","l"],["repas","swing","l"],["repas","bucket","l"],["repas","night","l"],["repas","dance","l"]];
+const EV={repas:"1 Repas pour tous",ksp:"King Street Party",mbole:"Mbolé Expérience"};
+const S=[["Facebook","i-fb","https://www.facebook.com/search/top?q=Nostress%20Agency"],["Instagram","i-ig","https://www.instagram.com/explore/search/keyword/?q=Nostress%20Agency"],["TikTok","i-tt","https://www.tiktok.com/search?q=Nostres%20Agency"]];
+const $=id=>document.getElementById(id);
+let L='fr',filter='repas',cur=0,list=[];
+
+/* ---------- Rendu ---------- */
+function render(){
+ const t=T[L],d=DATA[L];
+ document.documentElement.lang=L;document.title=t.title;
+ document.querySelectorAll('[data-i]').forEach(e=>{const k=e.dataset.i;if(t[k]!=null)e.textContent=t[k]});
+ document.querySelectorAll('.lang button').forEach(b=>b.setAttribute('aria-pressed',b.dataset.l===L));
+ $('prev').setAttribute('aria-label',t.prev);$('next').setAttribute('aria-label',t.next);
+ const sel=[...document.querySelectorAll('.tab')].findIndex(b=>b.getAttribute('aria-selected')==='true');const on=sel<0?3:sel;
+ $('tablist').innerHTML=d.D.map((x,k)=>`<button class="tab" role="tab" id="tab${k}" aria-controls="pan${k}" aria-selected="${k===on}" tabindex="${k===on?0:-1}"><i></i>${x[0]}</button>`).join('');
+ $('panels').innerHTML=d.D.map((x,k)=>`<div class="panel${k===3?' core':''}" role="tabpanel" id="pan${k}" aria-labelledby="tab${k}" ${k===on?'':'hidden'}>${k===3?`<span class="tag">${t.core}</span>`:''}<h3>${x[0]}</h3><p>${x[1]}</p><ul class="chips">${x[2].map(s=>`<li>${s}</li>`).join('')}</ul></div>`).join('');
+ bindTabs();
+ $('route').innerHTML=d.M.map((m,k)=>`<li><span class="stop">${k+1}</span><div><h3>${m[0]}</h3><p>${m[1]}</p></div></li>`).join('');
+ $('stats').innerHTML=d.stats.map(x=>`<div><b>${x[0]}</b><span>${x[1]}</span>${x[2]?`<small>${x[2]}</small>`:''}</div>`).join('');
+ $('facts').innerHTML=d.facts.map(s=>`<li>${s}</li>`).join('');
+ $('cards').innerHTML=CARDS.map((c,k)=>`<article class="card"><div class="art">${c.art?BENIN:`<img src="img/${c.img}.jpg" alt="${c.t}" loading="lazy">`}</div><div class="txt"><div class="kind">${d.C[k][0]}</div><h3>${c.t}</h3><p>${d.C[k][1]}</p>${c.go?`<button class="more" data-go="${c.go}">${t.photos}</button>`:''}</div></article>`).join('');
+ $('filters').innerHTML=[['all',t.all],['repas',EV.repas],['ksp',EV.ksp],['mbole',EV.mbole]].map(f=>`<button data-f="${f[0]}" aria-pressed="${filter===f[0]}">${f[1]}</button>`).join('');
+ drawStrip();
+ $('aud').innerHTML=d.aud.map(s=>`<li>${s}</li>`).join('');
+ $('why').innerHTML=d.W.map(w=>`<div><h3>${w[0]}</h3><p>${w[1]}</p></div>`).join('');
+ $('f-type').innerHTML=d.types.map(s=>`<option>${s}</option>`).join('');
+ $('f-need').innerHTML=d.D.map(x=>`<option>${x[0]}</option>`).join('')+`<option>${t.unsure}</option>`;
+ $('soc').innerHTML=S.map(s=>`<a href="${s[2]}" target="_blank" rel="noopener"><svg><use href="#${s[1]}"/></svg>${s[0]}</a>`).join('');
+ $('socF').innerHTML=S.map(s=>`<a href="${s[2]}" target="_blank" rel="noopener">${s[0]} : Nostress Agency</a>`).join('');
+ $('roles').innerHTML=d.roles.map(r=>`<li>${r}</li>`).join('');
+ $('fbody').innerHTML=d.F.map(p=>`<p class="${p[0]}">${p[1]}</p>`).join('');
+ $('motto').innerHTML=d.motto.map(m=>`<span>${m}</span>`).join('');
+ document.title=location.hash==='#fondateur'?t.tF:t.title;
+ setSnowLabel();
+ $('err').textContent='';$('send').classList.remove('show');
+}
+function bindTabs(){
+ const tabs=[...document.querySelectorAll('.tab')];
+ const sel=k=>{tabs.forEach((b,j)=>{b.setAttribute('aria-selected',j===k);b.tabIndex=j===k?0:-1;$('pan'+j).hidden=j!==k});tabs[k].focus({preventScroll:true});tabs[k].scrollIntoView({block:'nearest',inline:'nearest'})};
+ tabs.forEach((b,k)=>{b.onclick=()=>sel(k);b.onkeydown=e=>{if(e.key==='ArrowRight'||e.key==='ArrowDown'){e.preventDefault();sel((k+1)%tabs.length)}if(e.key==='ArrowLeft'||e.key==='ArrowUp'){e.preventDefault();sel((k+tabs.length-1)%tabs.length)}}});
+}
+function drawStrip(){
+ list=G.filter(g=>filter==='all'||g[0]===filter);
+ $('strip').innerHTML=list.map((g,k)=>`<button class="${g[2]}" data-k="${k}" aria-label="${EV[g[0]]} – ${k+1}"><img src="img/${g[1]}.jpg" alt="${EV[g[0]]}" loading="lazy"><span>${EV[g[0]]}</span></button>`).join('');
+ $('strip').scrollLeft=0;
+}
+document.addEventListener('click',e=>{
+ const f=e.target.closest('[data-f]');if(f){filter=f.dataset.f;document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b===f));drawStrip();return}
+ const g=e.target.closest('[data-go]');if(g){filter=g.dataset.go;document.querySelectorAll('[data-f]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.f===filter));drawStrip();$('galerie').scrollIntoView();return}
+});
+
+/* ---------- Galerie + visionneuse ---------- */
+const strip=$('strip');
+const step=d=>strip.scrollBy({left:d*Math.min(strip.clientWidth*.8,700),behavior:matchMedia('(prefers-reduced-motion:reduce)').matches?'auto':'smooth'});
+$('prev').onclick=()=>step(-1);$('next').onclick=()=>step(1);
+strip.addEventListener('keydown',e=>{if(e.key==='ArrowRight'){e.preventDefault();step(1)}if(e.key==='ArrowLeft'){e.preventDefault();step(-1)}});
+const lb=$('lb');
+const show=k=>{cur=(k+list.length)%list.length;$('lbImg').src='img/'+list[cur][1]+'.jpg';$('lbImg').alt=EV[list[cur][0]];$('lbCount').textContent=EV[list[cur][0]]+' · '+(cur+1)+' / '+list.length};
+strip.addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;show(+b.dataset.k);try{lb.showModal()}catch(err){lb.setAttribute('open','')}});
+$('lbPrev').onclick=()=>show(cur-1);$('lbNext').onclick=()=>show(cur+1);$('lbClose').onclick=()=>lb.close();
+lb.addEventListener('click',e=>{if(e.target===lb)lb.close()});
+lb.addEventListener('keydown',e=>{if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)});
+
+/* ---------- Contact ---------- */
+const f=$('cform'),sd=$('send');
+f.addEventListener('input',()=>sd.classList.remove('show'));
+f.addEventListener('submit',e=>{e.preventDefault();const t=T[L];$('err').textContent='';
+ const v=n=>f.elements[n].value.trim(),n=v('name'),m=v('msg');
+ if(!n){$('err').textContent=t.eName;f.elements.name.focus();return}
+ if(m.length<10){$('err').textContent=t.eMsg;f.elements.msg.focus();return}
+ const body=`${t.msgHi}\n\n${t.msgMe} ${n}${v('org')?' ('+v('org')+')':''} – ${v('type')}.\n${t.msgNeed} : ${v('need')}\n\n${m}`;
+ $('sendWa').href='https://wa.me/237696764331?text='+encodeURIComponent(body);
+ $('sendMail').href='mailto:Nostress01995@gmail.com?subject='+encodeURIComponent('Projet – '+n)+'&body='+encodeURIComponent(body);
+ sd.classList.add('show');$('sendWa').focus()});
+
+/* ---------- Langue + menu ---------- */
+document.querySelectorAll('.lang button').forEach(b=>b.addEventListener('click',()=>{L=b.dataset.l;try{localStorage.setItem('nsLang',L)}catch(e){}render()}));
+try{L=localStorage.getItem('nsLang')||((navigator.language||'fr').startsWith('en')?'en':'fr')}catch(e){L='fr'}
+const mb=$('menuBtn'),lk=$('links');
+mb.addEventListener('click',()=>{const o=lk.classList.toggle('open');mb.setAttribute('aria-expanded',o)});
+lk.addEventListener('click',e=>{if(e.target.tagName==='A'){lk.classList.remove('open');mb.setAttribute('aria-expanded',false)}});
+$('yr').textContent=new Date().getFullYear();
+
+/* ---------- Saison de Noël : logo avec bonnet + neige (1er déc. → 6 janv.) ---------- */
+const now=new Date(),XMAS=(now.getMonth()===11)||(now.getMonth()===0&&now.getDate()<=6);
+const snowBtn=$('snowBtn'),cv=$('snow');
+let snowOn=false;
+function setSnowLabel(){if(!XMAS)return;const lbl=T[L][snowOn?'snowOn':'snowOff'];snowBtn.setAttribute('aria-label',lbl);snowBtn.title=lbl;snowBtn.setAttribute('aria-pressed',snowOn)}
+if(XMAS){
+ document.documentElement.classList.add('xmas');
+ document.querySelectorAll('img[data-x]').forEach(i=>{i.src=i.dataset.x});
+ const rm=matchMedia('(prefers-reduced-motion: reduce)');
+ const cx=cv.getContext('2d');let fl=[],raf=0,W=0,H=0,last=0;
+ const mk=top=>({x:Math.random()*W,y:top?-6:Math.random()*H,r:Math.random()*1.9+.7,v:Math.random()*22+18,ph:Math.random()*6.28,a:Math.random()*.45+.3});
+ function size(){const d=Math.min(window.devicePixelRatio||1,1.5);W=innerWidth;H=innerHeight;cv.width=Math.round(W*d);cv.height=Math.round(H*d);cx.setTransform(d,0,0,d,0,0);
+  const n=Math.round(Math.min(W<640?26:55,W*H/24000));while(fl.length<n)fl.push(mk(false));fl.length=n}
+ function frame(t){raf=requestAnimationFrame(frame);if(t-last<33)return;const dt=Math.min((t-last)/1000,.1);last=t;
+  cx.clearRect(0,0,W,H);cx.fillStyle='#fff';
+  for(const f of fl){f.y+=f.v*dt*(.6+f.r/3);f.ph+=dt*.9;f.x+=Math.sin(f.ph)*12*dt;
+   if(f.y>H+6||f.x<-10||f.x>W+10){Object.assign(f,mk(true))}
+   cx.globalAlpha=f.a;cx.beginPath();cx.arc(f.x,f.y,f.r,0,6.283);cx.fill()}
+  cx.globalAlpha=1}
+ function start(){if(raf||!snowOn||document.hidden)return;size();cv.classList.add('on');last=performance.now();raf=requestAnimationFrame(frame)}
+ function stop(){cancelAnimationFrame(raf);raf=0;cx.clearRect(0,0,W,H);cv.classList.remove('on')}
+ let pref=null;try{pref=localStorage.getItem('nsSnow')}catch(e){}
+ snowOn=pref?pref==='on':!rm.matches;
+ snowBtn.hidden=false;setSnowLabel();
+ snowBtn.addEventListener('click',()=>{snowOn=!snowOn;try{localStorage.setItem('nsSnow',snowOn?'on':'off')}catch(e){}setSnowLabel();snowOn?start():stop()});
+ document.addEventListener('visibilitychange',()=>{document.hidden?(cancelAnimationFrame(raf),raf=0):start()});
+ rm.addEventListener&&rm.addEventListener('change',e=>{if(e.matches&&!pref){snowOn=false;stop();setSnowLabel()}});
+ let rt;addEventListener('resize',()=>{clearTimeout(rt);rt=setTimeout(()=>{if(raf)size()},150)});
+ start();
+}
+function route(){const f=location.hash==='#fondateur';$('home').hidden=f;$('fondateur').hidden=!f;document.title=f?T[L].tF:T[L].title;
+ if(f){window.scrollTo(0,0);return}
+ const id=location.hash.slice(1),el=id&&id!=='top'&&document.getElementById(id);if(el)requestAnimationFrame(()=>el.scrollIntoView());else if(id==='top')window.scrollTo(0,0)}
+window.addEventListener('hashchange',route);
+document.addEventListener('click',e=>{const a=e.target.closest('a[href^="#"]');if(a&&a.getAttribute('href')===location.hash){route()}});
+render();route();
+}
+</script>
+</body>
+</html>
